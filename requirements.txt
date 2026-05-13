@@ -1,0 +1,9 @@
+# This project's core functionality uses only the Python standard library.
+# No installation is required to run in mock mode.
+#
+# Install optional packages to use a real LLM backend:
+#
+#   pip install openai      # OpenAI-compatible API (OpenAI, vLLM, Ollama, etc.)
+#   pip install anthropic   # Anthropic Claude API
+#
+# The default SiliconFlow backend uses urllib (stdlib) and needs no extra packages.

@@ -1,0 +1,39 @@
+# Credentials — never commit these
+.env
+*.key
+*.pem
+*.p12
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Node (future-proof)
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.cache
+.DS_Store
+
+# Experiment outputs
+results/
+
+# Model weights and large datasets
+*.pkl
+*.h5
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+data/
+datasets/
